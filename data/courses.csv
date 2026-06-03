@@ -1,0 +1,21 @@
+course_name,subject,difficulty,workload,description,pathways
+CS 1114,Computer Science,Medium,High,Introduction to software design using Java with object-oriented programming and basic data structures,None
+CS 2114,Computer Science,Medium,High,Software design and data structures using Java with algorithm development and team projects,None
+CS 3114,Computer Science,Hard,High,Advanced data structures and algorithms including sorting searching hashing trees and file systems,None
+CS 3744,Computer Science,Medium,Medium,Introduction to GUI programming and design patterns using event-driven programming concepts,None
+CS 4104,Computer Science,Hard,High,Data and algorithm analysis with focus on computational complexity and optimization techniques,None
+CS 4624,Computer Science,Medium,High,Machine learning fundamentals including supervised unsupervised learning neural networks and deep learning,None
+MATH 1226,Mathematics,Medium,High,Calculus of a single variable including derivatives integrals and applications to science and engineering,5f
+MATH 2214,Mathematics,Hard,High,Introduction to linear algebra with matrices vector spaces eigenvalues and linear transformations,None
+STAT 3615,Statistics,Medium,Medium,Biological statistics with applications to experimental design hypothesis testing and data analysis,5a
+ENGL 1106,English,Easy,Low,First-year writing course focusing on academic writing research skills and critical thinking,1f
+ENGL 3764,English,Medium,Medium,Creative writing workshop with emphasis on fiction poetry and narrative techniques,1a
+PHIL 2125,Philosophy,Medium,Low,Introduction to ethics exploring moral philosophy theories and contemporary ethical issues,2
+HIST 1215,History,Easy,Low,Introduction to world history examining major civilizations cultures and historical developments,2
+PSYC 1004,Psychology,Easy,Low,Introduction to psychology covering human behavior cognition development and mental processes,3
+ECON 2005,Economics,Medium,Medium,Principles of economics including microeconomics supply demand market structures and economic policy,3
+BIOL 1105,Biology,Medium,High,Principles of biology covering cell structure genetics evolution ecology and biological systems,4
+CHEM 1035,Chemistry,Hard,High,General chemistry including atomic structure chemical bonding reactions thermodynamics and equilibrium,4
+PHYS 2305,Physics,Hard,High,Foundations of physics covering mechanics energy motion forces and thermodynamics with calculus,4
+ENGE 1024,Engineering,Easy,Medium,Introduction to engineering design and problem solving with hands-on projects and teamwork,None
+COMM 2004,Communication,Easy,Low,Public speaking and presentation skills with focus on audience analysis delivery and persuasion,1a
